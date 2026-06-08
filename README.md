@@ -5,8 +5,8 @@ A modern and responsive Food Ordering Platform that allows users to browse food 
 ## 🚀 Live Demo
 
 Visit the website here:
-
-https://bhavanishree-10.github.io/food-ordering-platform/
+[
+https://bhavanishree-10.github.io/food-ordering-platform/](https://bhavanishree-10.github.io/food-ordering-c/)
 
 ## ✨ Features
 
